@@ -1,7 +1,5 @@
-﻿# Emergent AI-Human Cooperation Through Adversarial Optimization
+# Emergent AI-Human Cooperation Through Adversarial Optimization
 
-Standalone thesis paper.
+This repository is a superseded duplicate. The canonical version of this thesis lives at https://github.com/darksciencedivision-ctrl/emergent-ai-human-cooperation-thesis
 
-- **File:** THESIS.md
-- **Author:** Samuel Lawson
-- **Profile:** https://github.com/darksciencedivision-ctrl
+It is retained for history; its contents are not maintained.
